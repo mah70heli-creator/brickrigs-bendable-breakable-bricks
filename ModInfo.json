@@ -1,0 +1,10 @@
+{
+  "ModName": "BendableBreakableBricks",
+  "ModVersion": "1.0.0",
+  "ModAuthor": "Buffy",
+  "ModDescription": "Adds realistic bendable and breakable bricks, fluid physics, and an F6 spawn menu to Brick Rigs.",
+  "GameVersion": "latest",
+  "Dependencies": [],
+  "LoadPriority": 100,
+  "ContentMountPoint": "/Game/Mods/BendableBreakableBricks/"
+}
